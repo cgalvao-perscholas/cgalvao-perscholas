@@ -20,5 +20,5 @@ I’m Cristiano Galvao—a multi-time Microsoft MVP, analytics consultant, and e
 
 1. **Executive KPI Tracker** — Monthly margin and variance reporting.
 2. **Customer Retention Analysis** — Cohort trends and churn drivers.
-3. **Project Plan** - Made in Excel. Link: https://github.com/cgalvao-perscholas/cgalvao-perscholas/blob/main/Project%20Plan.xlsx
+3. **Project Plan** - Made in Excel. Link: https://github.com/cgalvao-perscholas/cgalvao-perscholas/raw/refs/heads/main/Project%20Plan.xlsx
 
