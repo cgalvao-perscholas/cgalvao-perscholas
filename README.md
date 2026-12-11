@@ -1,4 +1,8 @@
-# Cristiano Galvao — Business Intelligence Analyst
+# Cristiano Galvao — Technical Instructor, Per Scholas
+
+## 
+
+## About
 
 Focused on turning operational data into reliable reporting and clear decisions.
 
