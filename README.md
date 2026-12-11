@@ -4,7 +4,7 @@
 
 ## About
 
-Focused on turning operational data into reliable reporting and clear decisions.
+I’m Cristiano Galvao—a multi-time Microsoft MVP, analytics consultant, and educator with an MBA in Data Science \& Analytics. Based in New York City, I help organizations and professionals turn raw data and spreadsheet workflows into clear, reliable decision-making.   Over the years, my work has spanned analytics strategy, consulting, and hands-on technical instruction—including roles as an Analytics Strategist at GENECSIS, Analytics Consultant, Brand Ambassador at Sheetcast, and Online Instructor for LinkedIn Learning. Beyond client delivery, I love building community around practical data skills: I organize Excel Weekend (an Excel conference in Latin America) and co-host in-person meetups in New York.
 
 
 
